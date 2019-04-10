@@ -1,3 +1,18 @@
+## 2.6.2 
+Released: 10.04.2019
+
+**Changelog**
+* strongswan: update
+* snmp: new packages
+* iolines: improved 
+* pollmydevice: hint, description added
+* sysupgrade: improved upgrade process
+* smstools3: update and disabled by default
+* cmux: disabled
+* cpufreq: mxs support 
+* gpsd: disabled by default
+* various small fixes and updates
+
 ## 2.6.1 
 Released: 29.01.2019
 
